@@ -381,7 +381,7 @@ function updatePlayer() {
   const gy = typeof goal.y === 'function' ? goal.y() : goal.y;
   if (player.x + player.w > goal.x && player.x < goal.x + goal.w && player.y + player.h > gy) {
     state = 'win'; playSound('win');
-    showDialogue("Merci beaucoup ! En effet, il s'agit d'un papyrus egyptien très précieux !", "tintin", null, () => {
+    showDialogue("Merci beaucoup ! En effet, il s'agit d'un papyrus egyptien très précieux !", "tintin", () => {
       showDialogue("Sa place est dans une exposition que tu pourras visiter si tu veut revoir ce trésor historique de plus près !", "tintin");
     });
   }
